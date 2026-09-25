@@ -30,3 +30,5 @@ Open the project in an IDE with Java 21 configured and run `Main.java`.
 ## Project Status
 
 Currently in Phase 01: application requirements and database design.
+
+Google Drive Link: https://drive.google.com/drive/folders/1OIb8u6fbvHvrOLpzDQroTFLh3yCfFTA9?usp=drive_link
