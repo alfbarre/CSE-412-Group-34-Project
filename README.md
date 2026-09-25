@@ -2,7 +2,7 @@
 
 Student Grade Manager developed for CSE 412. A command-line interface that will let users interact with a PostgreSQL database through a simple text-based menu and prompts.
 
-Team Members: Alfonso Barrera, John Ixcoy Sultan Almotiri
+Team Members: Alfonso Barrera, John Ixcoy, Sultan Almotiri
 
 ## Requirements
 
