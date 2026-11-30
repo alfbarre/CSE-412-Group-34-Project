@@ -15,7 +15,11 @@
     </properties>
 
     <dependencies>
-        <!-- PostgreSQL JDBC will eventually go here -->
+        <dependency>
+            <groupId>org.postgresql</groupId>
+            <artifactId>postgresql</artifactId>
+            <version>42.7.15</version>
+        </dependency>
     </dependencies>
 
 </project>
