@@ -1,4 +1,4 @@
-# CSE 412 Group 34 Project - Student Grade Manager
+# CSE 412 Fall 2026 Group 34 Project - Student Grade Manager
 
 Student Grade Manager is a command-line application developed for CSE 412: Database Management. The application allows users to interact with a PostgreSQL database through a text-based menu and interactive prompts.
 
@@ -56,12 +56,24 @@ Student Grade Manager is a command-line application developed for CSE 412: Datab
 git clone https://github.com/alfbarre/CSE-412-Group-34-Project.git
 cd CSE-412-Group-34-Project
 ```
-
 ### 2. Set Up the Database
 
 Ensure PostgreSQL is installed and running.
 
-Create a new, empty database named `CSE412_Group34`. This can be done through pgAdmin or by running:
+#### Using pgAdmin
+
+1. Connect to your local PostgreSQL server in pgAdmin.
+2. Right-click Databases and select Create > Database.
+3. Create a new, empty database named `CSE412_Group34`.
+4. Right-click the newly created database and select Restore.
+5. Set the format to Plain.
+6. Browse to `database/CSE412_Group34.sql` within the cloned repository.
+7. Leave the remaining settings at their defaults and click Restore.
+8. Refresh the database once restoration is complete.
+
+#### Using the Command Line
+
+Create a new, empty database named `CSE412_Group34`:
 
 ```bash
 createdb -h localhost -U postgres CSE412_Group34
@@ -96,9 +108,13 @@ If PostgreSQL uses a different username, hostname, or port, adjust the commands 
 2. Configure the project SDK to Java 21.
 3. Allow Maven to download the required dependencies.
 4. Open `src/main/java/org/example/Main.java`.
-5. Run the `main()` method.
+5. Click the green Run icon next to the `main()` method.
+
+If the Run icon is unavailable, open the Maven tool window on the right sidebar and select Reload All Maven Projects.
 
 #### Using Maven
+
+Ensure Maven is installed and available from your terminal.
 
 From the project root, run:
 
