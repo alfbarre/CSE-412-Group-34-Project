@@ -1,3 +1,9 @@
+/*
+CSE 412 - Group 34 Project
+Alfonso Barrera, John Ixcoy, Sultan Almotiri 
+
+Enrollement file that handles multiple actions related to enrollment and student grades.
+*/
 package org.example;
 
 import java.sql.*;
@@ -7,6 +13,7 @@ import java.util.Set;
 
 public class EnrollmentManager {
 
+    // returns all students and their enrolled courses. WHERE clauses appended to in different functions.
     private static final String ENROLLMENT_QUERY = """
             SELECT e.student_id, e.course_id,
                    s.first_name, s.last_name,
@@ -23,6 +30,7 @@ public class EnrollmentManager {
         this.scanner = scanner;
     }
 
+    // main menu funciton to determine user action
     public void menu() {
         boolean running = true;
 
