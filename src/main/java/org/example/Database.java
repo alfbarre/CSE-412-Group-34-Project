@@ -1,3 +1,9 @@
+/*
+CSE 412 - Group 34 Project
+Alfonso Barrera, John Ixcoy, Sultan Almotiri 
+
+Database file that determines manual or saved configuration, depending on user choice.
+*/
 package org.example;
 
 import java.io.Console;
@@ -11,6 +17,7 @@ import java.util.Scanner;
 
 public class Database {
 
+    // returns connection to main upon a succesful manual or saved configuration.
     public static Connection connect(Scanner scanner) {
 
         while (true) {
