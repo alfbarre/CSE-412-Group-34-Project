@@ -1,3 +1,9 @@
+/*
+CSE 412 - Group 34 Project
+Alfonso Barrera, John Ixcoy, Sultan Almotiri 
+
+Main file to handle conenction to database and show the start view.
+*/
 package org.example;
 
 import java.sql.Connection;
