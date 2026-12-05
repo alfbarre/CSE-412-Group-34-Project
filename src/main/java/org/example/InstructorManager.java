@@ -41,10 +41,10 @@ public class InstructorManager {
 
             try {
                 switch (choice) {
-                    case "1" -> addInstructor();
-                    case "2" -> viewInstructors();
-                    case "3" -> updateInstructor();
-                    case "4" -> deleteInstructor();
+                    case "1" -> { clearTerminal(); addInstructor(); }
+                    case "2" -> { clearTerminal(); viewInstructors(); }
+                    case "3" -> { clearTerminal(); updateInstructor(); }
+                    case "4" -> { clearTerminal(); deleteInstructor(); }
                     case "0" -> running = false;
                     default -> System.out.println("Invalid choice.");
                 }
@@ -54,6 +54,12 @@ public class InstructorManager {
                 System.out.println("Instructor ID must be an integer.");
             }
         }
+	clearTerminal();
+    }
+
+    public static void clearTerminal() {
+	System.out.print("\033[H\033[2J");
+	System.out.flush();
     }
 
     private void addInstructor() throws SQLException {
