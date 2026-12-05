@@ -48,10 +48,10 @@ public class Main {
                 String choice = scanner.nextLine().trim();
 
                 switch (choice) {
-                    case "1" -> studentManager.menu();
-                    case "2" -> instructorManager.menu();
-                    case "3" -> courseManager.menu();
-                    case "4" -> enrollmentManager.menu();
+                    case "1" -> { clearTerminal(); studentManager.menu(); }
+                    case "2" -> { clearTerminal(); instructorManager.menu(); }
+                    case "3" -> { clearTerminal(); courseManager.menu(); } 
+                    case "4" -> { clearTerminal(); enrollmentManager.menu(); } 
                     case "0" -> running = false;
                     default -> System.out.println("Invalid choice.");
                 }
@@ -62,5 +62,10 @@ public class Main {
         } catch (SQLException e) {
             System.out.println("Database error: " + e.getMessage());
         }
+    }
+
+    public static void clearTerminal() {
+	System.out.print("\033[H\033[2J");
+	System.out.flush();
     }
 }

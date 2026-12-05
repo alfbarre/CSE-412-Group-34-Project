@@ -51,12 +51,12 @@ public class EnrollmentManager {
 
             try {
                 switch (choice) {
-                    case "1" -> enrollStudent();
-                    case "2" -> viewEnrollments();
-                    case "3" -> viewStudentGrades();
-                    case "4" -> viewCourseRoster();
-                    case "5" -> updateGrade();
-                    case "6" -> removeEnrollment();
+                    case "1" -> { clearTerminal(); enrollStudent();    }
+                    case "2" -> { clearTerminal(); viewEnrollments();  }
+                    case "3" -> { clearTerminal(); viewStudentGrades();}
+                    case "4" -> { clearTerminal(); viewCourseRoster(); }
+                    case "5" -> { clearTerminal(); updateGrade();      }
+                    case "6" -> { clearTerminal(); removeEnrollment(); }
                     case "0" -> running = false;
                     default -> System.out.println("Invalid choice.");
                 }
@@ -66,6 +66,12 @@ public class EnrollmentManager {
                 System.out.println("IDs and grades must be integers.");
             }
         }
+	clearTerminal();
+    }
+
+    public static void clearTerminal() {
+	System.out.print("\033[H\033[2J");
+	System.out.flush();
     }
 
     private void enrollStudent() throws SQLException {

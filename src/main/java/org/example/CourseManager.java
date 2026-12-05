@@ -41,10 +41,10 @@ public class CourseManager {
 
             try {
                 switch (choice) {
-                    case "1" -> addCourse();
-                    case "2" -> viewCourses();
-                    case "3" -> updateCourse();
-                    case "4" -> deleteCourse();
+                    case "1" -> { clearTerminal(); addCourse();   }
+                    case "2" -> { clearTerminal(); viewCourses(); }
+                    case "3" -> { clearTerminal(); updateCourse();}
+                    case "4" -> { clearTerminal(); deleteCourse();}
                     case "0" -> running = false;
                     default -> System.out.println("Invalid choice.");
                 }
@@ -54,6 +54,12 @@ public class CourseManager {
                 System.out.println("ID must be an integer.");
             }
         }
+	clearTerminal();
+    }
+
+    public static void clearTerminal() {
+	System.out.print("\033[H\033[2J");
+	System.out.flush();
     }
 
     private void addCourse() throws SQLException {
