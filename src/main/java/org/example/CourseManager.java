@@ -1,3 +1,9 @@
+/*
+CSE 412 - Group 34 Project
+Alfonso Barrera, John Ixcoy, Sultan Almotiri 
+
+Handles course management view and functionality given user choice.
+*/
 package org.example;
 
 import java.sql.Connection;
@@ -16,6 +22,7 @@ public class CourseManager {
         this.scanner = scanner;
     }
 
+    // main function to determine user action
     public void menu() {
         boolean running = true;
 
